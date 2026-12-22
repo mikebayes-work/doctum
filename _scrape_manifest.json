@@ -1,11 +1,9 @@
 {
-  "run_date": "2026-12-18",
+  "run_date": "2026-12-22",
   "alerts": [
     "arts-bournemouth: returned 0 adverts (no PhD listing page found (sitemap and common paths) - add `seeds:`)",
     "chester: returned 0 adverts (found 2 listing page(s) and 0 candidate links, but none read like a PhD advert - needs proper rules)",
     "greenwich: returned 0 adverts (site refused the crawler (HTTP 403 on robots.txt))",
-    "hull: returned 0 adverts (no PhD listing page found (sitemap and common paths) - add `seeds:`)",
-    "plymouth: dropped from 21 to 10",
     "uea: returned 0 adverts (found 2 listing page(s) and 0 candidate links, but none read like a PhD advert - needs proper rules)"
   ],
   "sources": {
@@ -16,43 +14,43 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:29:21.069130+00:00"
+      "scraped_at": "2026-12-22T12:51:11.261141+00:00"
     },
     "cambridge": {
-      "scraped": 26,
-      "kept": 26,
-      "open": 25,
+      "scraped": 25,
+      "kept": 25,
+      "open": 24,
       "new": 0,
       "changed": 0,
-      "gone": 0,
-      "scraped_at": "2026-12-18T11:29:21.063745+00:00"
+      "gone": 1,
+      "scraped_at": "2026-12-22T12:51:15.803659+00:00"
     },
     "cranfield": {
       "scraped": 43,
       "kept": 43,
       "open": 42,
-      "new": 2,
+      "new": 0,
       "changed": 0,
-      "gone": 8,
-      "scraped_at": "2026-12-18T11:29:55.488490+00:00"
+      "gone": 0,
+      "scraped_at": "2026-12-22T12:51:38.231602+00:00"
     },
     "imperial": {
       "scraped": 71,
       "kept": 53,
       "open": 52,
       "new": 0,
-      "changed": 1,
+      "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:29:51.524529+00:00"
+      "scraped_at": "2026-12-22T12:52:08.218924+00:00"
     },
     "leeds": {
-      "scraped": 323,
-      "kept": 322,
-      "open": 321,
-      "new": 2,
-      "changed": 1,
-      "gone": 1,
-      "scraped_at": "2026-12-18T11:30:19.084430+00:00"
+      "scraped": 333,
+      "kept": 332,
+      "open": 331,
+      "new": 6,
+      "changed": 7,
+      "gone": 3,
+      "scraped_at": "2026-12-22T12:52:16.347427+00:00"
     },
     "liverpool": {
       "scraped": 4,
@@ -61,52 +59,52 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:29:23.304036+00:00"
+      "scraped_at": "2026-12-22T12:51:13.809827+00:00"
     },
     "loughborough": {
-      "scraped": 173,
-      "kept": 172,
-      "open": 171,
-      "new": 0,
-      "changed": 1,
-      "gone": 2,
-      "scraped_at": "2026-12-18T11:32:41.992579+00:00"
-    },
-    "nottingham": {
-      "scraped": 16,
-      "kept": 16,
-      "open": 16,
+      "scraped": 170,
+      "kept": 169,
+      "open": 169,
       "new": 0,
       "changed": 0,
+      "gone": 3,
+      "scraped_at": "2026-12-22T12:56:37.555811+00:00"
+    },
+    "nottingham": {
+      "scraped": 22,
+      "kept": 22,
+      "open": 22,
+      "new": 6,
+      "changed": 4,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:29:19.541828+00:00"
+      "scraped_at": "2026-12-22T12:51:09.867020+00:00"
     },
     "southampton": {
       "scraped": 272,
       "kept": 270,
       "open": 130,
-      "new": 1,
+      "new": 3,
       "changed": 0,
-      "gone": 29,
-      "scraped_at": "2026-12-18T11:33:39.189292+00:00"
+      "gone": 3,
+      "scraped_at": "2026-12-22T12:57:06.210217+00:00"
     },
     "surrey": {
       "scraped": 13,
       "kept": 12,
       "open": 12,
-      "new": 0,
+      "new": 2,
       "changed": 0,
-      "gone": 1,
-      "scraped_at": "2026-12-18T11:29:23.277524+00:00"
+      "gone": 2,
+      "scraped_at": "2026-12-22T12:51:11.918379+00:00"
     },
     "swansea": {
-      "scraped": 1,
-      "kept": 1,
-      "open": 16,
-      "new": 0,
+      "scraped": 5,
+      "kept": 5,
+      "open": 5,
+      "new": 4,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:29:15.008182+00:00"
+      "scraped_at": "2026-12-22T12:51:06.264087+00:00"
     },
     "anglia-ruskin": {
       "scraped": 33,
@@ -115,7 +113,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:30:15.704796+00:00"
+      "scraped_at": "2026-12-22T12:52:15.679011+00:00"
     },
     "arts-bournemouth": {
       "scraped": 0,
@@ -124,7 +122,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:30:02.044969+00:00"
+      "scraped_at": "2026-12-22T12:52:14.640011+00:00"
     },
     "aston": {
       "scraped": 1,
@@ -142,16 +140,16 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:30:06.638672+00:00"
+      "scraped_at": "2026-12-22T12:51:55.379863+00:00"
     },
     "bcu": {
       "scraped": 37,
       "kept": 36,
       "open": 22,
-      "new": 1,
+      "new": 0,
       "changed": 0,
-      "gone": 3,
-      "scraped_at": "2026-12-18T11:31:27.431486+00:00"
+      "gone": 0,
+      "scraped_at": "2026-12-22T12:53:14.346396+00:00"
     },
     "birkbeck": {
       "scraped": 15,
@@ -160,7 +158,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:30:43.295490+00:00"
+      "scraped_at": "2026-12-22T12:52:46.867553+00:00"
     },
     "birmingham": {
       "scraped": 11,
@@ -169,7 +167,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:30:32.073387+00:00"
+      "scraped_at": "2026-12-22T12:52:24.832272+00:00"
     },
     "bradford": {
       "scraped": 3,
@@ -178,7 +176,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:30:38.053579+00:00"
+      "scraped_at": "2026-12-22T12:52:39.121427+00:00"
     },
     "brighton": {
       "scraped": 13,
@@ -187,16 +185,16 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:30:45.955755+00:00"
+      "scraped_at": "2026-12-22T12:52:38.548259+00:00"
     },
     "bristol-all": {
-      "scraped": 16,
-      "kept": 16,
-      "open": 14,
+      "scraped": 14,
+      "kept": 14,
+      "open": 12,
       "new": 0,
       "changed": 0,
-      "gone": 0,
-      "scraped_at": "2026-12-18T11:31:23.649943+00:00"
+      "gone": 2,
+      "scraped_at": "2026-12-22T12:53:38.027592+00:00"
     },
     "brookes": {
       "scraped": 1,
@@ -205,16 +203,16 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:33:37.243471+00:00"
+      "scraped_at": "2026-12-22T12:56:13.995409+00:00"
     },
     "brunel": {
-      "scraped": 233,
-      "kept": 233,
+      "scraped": 231,
+      "kept": 231,
       "open": 20,
       "new": 0,
-      "changed": 1,
-      "gone": 0,
-      "scraped_at": "2026-12-18T11:36:03.027346+00:00"
+      "changed": 0,
+      "gone": 2,
+      "scraped_at": "2026-12-22T12:56:05.783205+00:00"
     },
     "cardiff-met": {
       "scraped": 1,
@@ -223,7 +221,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:31:00.342569+00:00"
+      "scraped_at": "2026-12-22T12:52:59.815012+00:00"
     },
     "cardiff": {
       "scraped": 13,
@@ -241,7 +239,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:31:00.044577+00:00"
+      "scraped_at": "2026-12-22T12:52:56.308127+00:00"
     },
     "courtauld": {
       "scraped": 1,
@@ -250,7 +248,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:31:05.606840+00:00"
+      "scraped_at": "2026-12-22T12:53:11.056162+00:00"
     },
     "coventry": {
       "scraped": 23,
@@ -259,7 +257,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:32:28.343301+00:00"
+      "scraped_at": "2026-12-22T12:54:30.161064+00:00"
     },
     "cumbria": {
       "scraped": 1,
@@ -268,7 +266,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:31:21.992780+00:00"
+      "scraped_at": "2026-12-22T12:53:16.654232+00:00"
     },
     "derby": {
       "scraped": 28,
@@ -277,16 +275,16 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:31:39.244530+00:00"
+      "scraped_at": "2026-12-22T12:53:32.046583+00:00"
     },
     "dmu": {
       "scraped": 5,
       "kept": 4,
       "open": 3,
       "new": 0,
-      "changed": 0,
+      "changed": 1,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:31:35.497097+00:00"
+      "scraped_at": "2026-12-22T12:53:25.696679+00:00"
     },
     "essex": {
       "scraped": 8,
@@ -304,7 +302,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:32:03.083142+00:00"
+      "scraped_at": "2026-12-22T12:54:03.285530+00:00"
     },
     "glasgow": {
       "scraped": 53,
@@ -313,7 +311,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:32:24.809927+00:00"
+      "scraped_at": "2026-12-22T12:54:22.862337+00:00"
     },
     "goldsmiths": {
       "scraped": 4,
@@ -322,7 +320,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:32:02.618526+00:00"
+      "scraped_at": "2026-12-22T12:54:17.258587+00:00"
     },
     "greenwich": {
       "scraped": 0,
@@ -331,7 +329,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:32:03.088410+00:00"
+      "scraped_at": "2026-12-22T12:54:17.612912+00:00"
     },
     "hartpury": {
       "scraped": 1,
@@ -340,16 +338,16 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:32:23.790317+00:00"
+      "scraped_at": "2026-12-22T12:54:36.558672+00:00"
     },
     "heriot-watt": {
       "scraped": 21,
       "kept": 21,
-      "open": 13,
+      "open": 12,
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:32:43.595791+00:00"
+      "scraped_at": "2026-12-22T12:54:48.129013+00:00"
     },
     "hertfordshire": {
       "scraped": 6,
@@ -365,18 +363,18 @@
       "kept": 2,
       "open": 2,
       "new": 0,
-      "changed": 1,
+      "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:32:27.617016+00:00"
+      "scraped_at": "2026-12-22T12:54:36.469501+00:00"
     },
     "hull": {
-      "scraped": 0,
-      "kept": 0,
-      "open": 1,
+      "scraped": 1,
+      "kept": 1,
+      "open": 0,
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:33:11.343688+00:00"
+      "scraped_at": "2026-12-22T12:54:54.870405+00:00"
     },
     "kcl": {
       "scraped": 8,
@@ -394,7 +392,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:33:10.357016+00:00"
+      "scraped_at": "2026-12-22T12:55:22.129256+00:00"
     },
     "leeds-beckett": {
       "scraped": 34,
@@ -403,7 +401,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:34:29.683864+00:00"
+      "scraped_at": "2026-12-22T12:57:59.315879+00:00"
     },
     "lincoln": {
       "scraped": 1,
@@ -412,7 +410,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:33:11.915164+00:00"
+      "scraped_at": "2026-12-22T12:55:16.345050+00:00"
     },
     "liverpool-all": {
       "scraped": 18,
@@ -421,7 +419,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:34:16.184757+00:00"
+      "scraped_at": "2026-12-22T12:55:42.791063+00:00"
     },
     "london-met": {
       "scraped": 1,
@@ -430,7 +428,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:33:24.790253+00:00"
+      "scraped_at": "2026-12-22T12:55:42.156749+00:00"
     },
     "mmu": {
       "scraped": 7,
@@ -439,16 +437,16 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:33:48.031208+00:00"
+      "scraped_at": "2026-12-22T12:56:07.174480+00:00"
     },
     "plymouth": {
-      "scraped": 10,
-      "kept": 10,
-      "open": 21,
-      "new": 0,
+      "scraped": 18,
+      "kept": 18,
+      "open": 18,
+      "new": 8,
       "changed": 0,
-      "gone": 0,
-      "scraped_at": "2026-12-18T11:33:47.012859+00:00"
+      "gone": 11,
+      "scraped_at": "2026-12-22T12:56:41.914629+00:00"
     },
     "portsmouth": {
       "scraped": 13,
@@ -457,7 +455,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:33:52.192598+00:00"
+      "scraped_at": "2026-12-22T12:56:31.773829+00:00"
     },
     "qmu": {
       "scraped": 1,
@@ -466,16 +464,16 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:33:42.469717+00:00"
+      "scraped_at": "2026-12-22T12:56:23.816636+00:00"
     },
     "qmul": {
-      "scraped": 189,
-      "kept": 189,
-      "open": 148,
+      "scraped": 187,
+      "kept": 187,
+      "open": 146,
       "new": 0,
       "changed": 0,
-      "gone": 0,
-      "scraped_at": "2026-12-18T11:34:32.479338+00:00"
+      "gone": 2,
+      "scraped_at": "2026-12-22T12:57:52.062397+00:00"
     },
     "rca": {
       "scraped": 3,
@@ -484,7 +482,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:34:02.375806+00:00"
+      "scraped_at": "2026-12-22T12:56:59.885603+00:00"
     },
     "rgu": {
       "scraped": 1,
@@ -493,7 +491,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:33:49.475180+00:00"
+      "scraped_at": "2026-12-22T12:56:30.761985+00:00"
     },
     "royal-holloway": {
       "scraped": 4,
@@ -502,7 +500,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:34:11.306972+00:00"
+      "scraped_at": "2026-12-22T12:57:07.039993+00:00"
     },
     "shu": {
       "scraped": 17,
@@ -511,16 +509,16 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:35:24.622301+00:00"
+      "scraped_at": "2026-12-22T12:58:08.623417+00:00"
     },
     "soas": {
       "scraped": 13,
       "kept": 13,
       "open": 13,
       "new": 0,
-      "changed": 2,
+      "changed": 1,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:34:29.322335+00:00"
+      "scraped_at": "2026-12-22T12:57:15.697291+00:00"
     },
     "sruc": {
       "scraped": 1,
@@ -529,16 +527,16 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:34:32.497742+00:00"
+      "scraped_at": "2026-12-22T12:57:12.773902+00:00"
     },
     "st-andrews": {
       "scraped": 4,
       "kept": 4,
-      "open": 1,
+      "open": 0,
       "new": 0,
-      "changed": 0,
+      "changed": 1,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:34:37.787015+00:00"
+      "scraped_at": "2026-12-22T12:57:33.379720+00:00"
     },
     "staffordshire": {
       "scraped": 1,
@@ -547,7 +545,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:34:58.686464+00:00"
+      "scraped_at": "2026-12-22T12:57:48.211817+00:00"
     },
     "suffolk": {
       "scraped": 1,
@@ -556,7 +554,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:34:40.772880+00:00"
+      "scraped_at": "2026-12-22T12:57:32.848684+00:00"
     },
     "sunderland": {
       "scraped": 1,
@@ -565,16 +563,16 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:34:53.956879+00:00"
+      "scraped_at": "2026-12-22T12:57:45.323794+00:00"
     },
     "sussex": {
       "scraped": 26,
       "kept": 26,
       "open": 26,
       "new": 0,
-      "changed": 2,
+      "changed": 1,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:34:48.631274+00:00"
+      "scraped_at": "2026-12-22T12:58:10.940500+00:00"
     },
     "trinity-laban": {
       "scraped": 1,
@@ -583,16 +581,16 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:35:10.069211+00:00"
+      "scraped_at": "2026-12-22T12:57:53.867146+00:00"
     },
     "ucl": {
-      "scraped": 2,
-      "kept": 2,
-      "open": 1,
-      "new": 0,
+      "scraped": 3,
+      "kept": 3,
+      "open": 2,
+      "new": 3,
       "changed": 0,
-      "gone": 0,
-      "scraped_at": "2026-12-18T11:35:00.124507+00:00"
+      "gone": 2,
+      "scraped_at": "2026-12-22T12:58:14.313893+00:00"
     },
     "uea": {
       "scraped": 0,
@@ -601,7 +599,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:31:25.048985+00:00"
+      "scraped_at": "2026-12-22T12:53:22.805324+00:00"
     },
     "uel": {
       "scraped": 3,
@@ -610,7 +608,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:31:44.196816+00:00"
+      "scraped_at": "2026-12-22T12:53:36.539801+00:00"
     },
     "uwl": {
       "scraped": 35,
@@ -619,7 +617,7 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:35:23.884397+00:00"
+      "scraped_at": "2026-12-22T12:58:20.579106+00:00"
     },
     "uws": {
       "scraped": 1,
@@ -628,25 +626,25 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:35:01.179725+00:00"
+      "scraped_at": "2026-12-22T12:57:59.439548+00:00"
     },
     "warwick": {
       "scraped": 8,
       "kept": 8,
       "open": 8,
       "new": 0,
-      "changed": 1,
+      "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:34:57.305944+00:00"
+      "scraped_at": "2026-12-22T12:57:53.730753+00:00"
     },
     "westminster": {
       "scraped": 22,
       "kept": 22,
       "open": 21,
-      "new": 1,
+      "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:37:12.856477+00:00"
+      "scraped_at": "2026-12-22T12:59:47.446155+00:00"
     },
     "worcester": {
       "scraped": 2,
@@ -655,11 +653,11 @@
       "new": 0,
       "changed": 0,
       "gone": 0,
-      "scraped_at": "2026-12-18T11:35:29.852834+00:00"
+      "scraped_at": "2026-12-22T12:58:24.415867+00:00"
     }
   },
   "not_working_yet": {
-    "aberdeen": "no PhD listing page found (sitemap and common paths) - add `seeds:`",
+    "aberdeen": "found 1 listing page(s) and 2 candidate links, but none read like a PhD advert - needs proper rules",
     "abertay": "no PhD listing page found (sitemap and common paths) - add `seeds:`",
     "aberystwyth": "no PhD listing page found (sitemap and common paths) - add `seeds:`",
     "bangor": "found 1 listing page(s) and 0 candidate links, but none read like a PhD advert - needs proper rules",
